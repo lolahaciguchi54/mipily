@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIPILY | Accesorios Personalizados para Bebés</title>
+    <style>
+        :root {
+            --rosa-vivido: #ff85a2; 
+            --celeste-agua: #a2d2ff; 
+            --amarillo-sol: #ffeead; 
+            --texto: #2d3436;
+            --blanco: #ffffff;
+            --whatsapp: #25d366;
+        }
+
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+
+        body { 
+            font-family: 'Quicksand', sans-serif; 
+            margin: 0; 
+            background-color: #fffafb; 
+            color: var(--texto); 
+        }
+        
+        .logo-container {
+            background: var(--blanco);
+            padding: 3rem 1rem 1.5rem;
+            text-align: center;
+            border-bottom: 5px solid var(--amarillo-sol);
+        }
+
+        .logo-img { max-width: 180px; height: auto; margin-bottom: 10px; }
+        .logo-text { font-size: 3rem; color: var(--rosa-vivido); margin: 0; font-weight: 700; text-transform: uppercase; }
+
+        .resena-artesanal {
+            max-width: 550px;
+            margin: 15px auto 0;
+            font-style: italic;
+            color: #636e72;
+            font-size: 1.1rem;
+            padding: 0 15px;
+        }
+
+        .banner-info {
+            background: var(--celeste-agua);
+            text-align: center;
+            padding: 10px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        .productos-container { padding: 4rem 1rem; max-width: 1200px; margin: auto; }
+        .grid-productos { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 25px; 
+        }
+
+        .card { 
+            background: var(--blanco); 
+            border-radius: 25px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+            text-align: center;
+            padding-bottom: 1.5rem;
+            transition: 0.3s;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .img-wrapper {
+            position: relative;
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            display: block;
+            text-decoration: none;
+        }
+
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .card:hover img { transform: scale(1.1); }
+
+        .tag-ilustrativa {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.85);
+            color: #888;
+            font-size: 0.65rem;
+            padding: 5px;
+            text-transform: uppercase;
+        }
+
+        .card h3 { color: var(--rosa-vivido); margin: 1.2rem 0 0.2rem; font-size: 1.3rem; }
+        .card .personaliza { 
+            font-size: 0.8rem; 
+            color: #2ecc71; 
+            font-weight: bold; 
+            margin-bottom: 8px;
+            display: block;
+        }
+        .card p { padding: 0 1rem; font-size: 0.9rem; color: #636e72; flex-grow: 1; margin-bottom: 15px; }
+
+        .btn-compra {
+            background: var(--whatsapp);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 0 20px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+        .btn-compra:hover { transform: scale(1.05); background: #1ebe57; }
+
+        footer { text-align: center; padding: 4rem 1rem; background: var(--blanco); border-top: 5px solid var(--celeste-agua); margin-top: 3rem; }
+        .hecho-mano { color: var(--rosa-vivido); font-weight: bold; font-size: 1.2rem; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="logo-container">
+        <img src="logo.png" alt="MIPILY Logo" class="logo-img">
+        <h1 class="logo-text">MIPILY</h1>
+        <p class="resena-artesanal">
+            Cada pieza es realizada a mano con dedicación absoluta. ✨<br>
+            Al ser artesanales, **ningún producto es igual a otro**, ¡creemos algo único para tu bebé!
+        </p>
+    </div>
+
+    <div class="banner-info">
+        🌈 Elegí tu estampa y colores favoritos 🌈
+    </div>
+
+    <section class="productos-container">
+        <div class="grid-productos">
+            
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20los%20Baberos">
+                    <img src="baberos.jpg" alt="Baberos MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Baberos</h3>
+                <span class="personaliza">✨ Estampas a elección</span>
+                <p>Impermeables y suaves para proteger su ropita.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20los%20Baberos" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20las%20Babitas">
+                    <img src="babitas.jpg" alt="Babitas MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Babitas</h3>
+                <span class="personaliza">✨ 100% Algodón</span>
+                <p>Delicadeza artesanal para el contacto con su piel.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20las%20Babitas" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20la%20Valija">
+                    <img src="balija.jpg" alt="Valija MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Valija</h3>
+                <span class="personaliza">✨ Personalizada</span>
+                <p>Ideal para organizar el viaje o la clínica.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20la%20Valija" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20las%20Bandanas">
+                    <img src="bandanas.jpg" alt="Bandanas MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Bandanas</h3>
+                <span class="personaliza">✨ Estilo y suavidad</span>
+                <p>El accesorio moderno que no puede faltar.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20las%20Bandanas" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20la%20Bolsita%20Primer%20Ajuar">
+                    <img src="bolsita primer ajuar.jpg" alt="Bolsita Ajuar MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Bolsita Primer Ajuar</h3>
+                <span class="personaliza">✨ Detalle único</span>
+                <p>Para guardar su primera ropita con todo el amor.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20la%20Bolsita%20Primer%20Ajuar" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Cambiador">
+                    <img src="cambiador.jpg" alt="Cambiador MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Cambiador</h3>
+                <span class="personaliza">✨ Práctico y lindo</span>
+                <p>Impermeable y plegable para llevar a todos lados.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Cambiador" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20la%20Chichonera">
+                    <img src="chichonera.jpg" alt="Chichonera MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Chichonera</h3>
+                <span class="personaliza">✨ A medida de tu cuna</span>
+                <p>Protección y suavidad para sus sueños.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20la%20Chichonera" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Colchón%20para%20Coche">
+                    <img src="colchon para coche.jpg" alt="Colchón Coche MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Colchón para Coche</h3>
+                <span class="personaliza">✨ Confort total</span>
+                <p>Paseos mucho más cómodos y acolchados.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Colchón%20para%20Coche" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20la%20Luna%20de%20Amamantar">
+                    <img src="luna de amamantar.jpg" alt="Luna Amamantar MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Luna de Amamantar</h3>
+                <span class="personaliza">✨ Ergonómica</span>
+                <p>El apoyo perfecto para vos y tu bebé.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20la%20Luna%20de%20Amamantar" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20las%20Mantas">
+                    <img src="mantas.jpg" alt="Mantas MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Mantas</h3>
+                <span class="personaliza">✨ Súper abrigaditas</span>
+                <p>Diferentes texturas para que no pasen frío.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20las%20Mantas" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20las%20Sábanas">
+                    <img src="sabanas.jpg" alt="Sábanas MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Sábanas</h3>
+                <span class="personaliza">✨ Algodón Premium</span>
+                <p>Juegos de sábanas a medida para su descanso.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20las%20Sábanas" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20los%20Cestos">
+                    <img src="cestos.jpg" alt="Cestos MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Cestos</h3>
+                <span class="personaliza">✨ Decorá el cuarto</span>
+                <p>Organizadores de tela para juguetes o accesorios.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20de%20los%20Cestos" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Neceser">
+                    <img src="nesecer.jpg" alt="Neceser MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Neceser</h3>
+                <span class="personaliza">✨ Todo en orden</span>
+                <p>El tamaño justo para pañales y perfumería.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Neceser" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Nido%20de%20Contención">
+                    <img src="nido de contencion.jpg" alt="Nido Contención MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Nido de Contención</h3>
+                <span class="personaliza">✨ Seguridad al dormir</span>
+                <p>Mantiene al bebé cómodo y contenido.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Nido%20de%20Contención" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <a class="img-wrapper" href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Porta%20Chupete">
+                    <img src="porta chupete.jpg" alt="Porta Chupete MIPILY">
+                    <div class="tag-ilustrativa">Imagen Ilustrativa</div>
+                </a>
+                <h3>Porta Chupete</h3>
+                <span class="personaliza">✨ Un detalle único</span>
+                <p>Diseños hermosos para que nunca se pierda.</p>
+                <a href="https://wa.me/543813629444?text=Hola%20MIPILY!%20Quiero%20info%20del%20Porta%20Chupete" class="btn-compra">Consultar WhatsApp</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p class="hecho-mano">🌈 HECHO A MANO CON AMOR 🌈</p>
+        <p>San Miguel de Tucumán, Argentina</p>
+        <p style="font-size: 0.8rem; color: #bbb; margin-top: 20px;">MIPILY &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
